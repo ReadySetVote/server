@@ -18,6 +18,6 @@
   },
   "homepage": "https://github.com/ReadySetVote/server#readme",
   "dependencies": {
-    "firebase-admin": "^8.6.0"
+    "firebase-admin": "^13.6.0"
   }
 }
